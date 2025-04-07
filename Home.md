@@ -15,8 +15,8 @@ Here's a summary of how we'll organize ourselves for this project:
 
 * We'll use this wiki to document all of our design decisions.
 * For consistency, let's follow this structure [Exemplar page here](https://github.com/ACCDjangoGirls/cosmetology_webapp/wiki/2025_03_27_Model_Planning):
-** All files pages should follow this naming convention: yyyy_mm_dd_title
-** In the page, include the name of the people who contributed to the content on the page
+     * All files pages should follow this naming convention: yyyy_mm_dd_title
+     * In the page, include the name of the people who contributed to the content on the page
 
 ## Branch-Based Development
 
@@ -30,14 +30,14 @@ Here's a summary of how we'll organize ourselves for this project:
 * All PRs will be reviewed live by the entire team before merging.
 * We do whole-group code reviews to build shared understanding and improve code quality. Although we're critiquing each-other's code in these reviews, we approach them with respect and a growth mindset!
 * Before requesting a review, developers must:
-** Ensure their branch is up to date with main (git merge main)
-** Confirm that the code works
-** Link the PR to the corresponding GitHub Issue using [the closes keyword](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/using-keywords-in-issues-and-pull-requests)
+     * Ensure their branch is up to date with main (git merge main)
+     * Confirm that the code works
+     * Link the PR to the corresponding GitHub Issue using [the closes keyword](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/using-keywords-in-issues-and-pull-requests)
 
 ## Code Review Procedure
 
 * We check whether the branch is up to date with main before merging.
 * If it’s out of date:
-** The developer should run `git merge main` and push the updated branch.
-** We resume the review once the branch is current and all issues are resolved.
+     * The developer should run `git merge main` and push the updated branch.
+     * We resume the review once the branch is current and all issues are resolved.
 * Only one PR is merged at a time to avoid conflicts.
